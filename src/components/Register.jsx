@@ -13,7 +13,7 @@ export default function Register() {
     e.preventDefault();
     try {
       const res = await axios.post(
-        "http://localhost:3000/api/user/signup",
+        "https://expense-tracker-be-iguz.onrender.com/api/user/signup",
         { email, password }
       );
 

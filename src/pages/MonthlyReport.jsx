@@ -18,7 +18,7 @@ export default function MonthlyReport() {
 
     try {
       const { data } = await axios.get(
-        `http://localhost:3000/api/report?month=${month}`,
+        `https://expense-tracker-be-iguz.onrender.com/api/report?month=${month}`,
         {
            withCredentials: true
 

@@ -11,7 +11,7 @@ const ExpensePage = () => {
   // Fetch categories from backend
   const fetchCategories = async () => {
     try {
-      const { data } = await axios.get("http://localhost:3000/api/category/get", {
+      const { data } = await axios.get("https://expense-tracker-be-iguz.onrender.com/api/category/get", {
         withCredentials: true,
       });
       setCategories(data);
@@ -30,7 +30,7 @@ const ExpensePage = () => {
 
     try {
       const { data } = await axios.post(
-        "http://localhost:3000/api/expenses/add",
+        "https://expense-tracker-be-iguz.onrender.com/api/expenses/add",
         { categoryId, amount, date },
         { withCredentials: true }
       );

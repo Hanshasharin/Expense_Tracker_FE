@@ -12,7 +12,7 @@ export default function BudgetPage() {
   // Fetch categories for dropdown
   const fetchCategories = async () => {
     try {
-      const { data } = await axios.get("http://localhost:3000/api/category/get", {
+      const { data } = await axios.get("https://expense-tracker-be-iguz.onrender.com/api/category/get", {
        withCredentials: true
 
       });
@@ -29,7 +29,7 @@ export default function BudgetPage() {
     try {
       const { data } = await axios.get(
         
-        `http://localhost:3000/api/budgets/get?month=${month}`,
+        `https://expense-tracker-be-iguz.onrender.com/api/budgets/get?month=${month}`,
 
         {
           withCredentials: true
@@ -57,7 +57,7 @@ export default function BudgetPage() {
    
     try {
   const { data } = await axios.post(
-    "http://localhost:3000/api/budgets/set",
+    "https://expense-tracker-be-iguz.onrender.com/api/budgets/set",
     { categoryId, month, limit },
     { withCredentials: true }
   );

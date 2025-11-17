@@ -15,7 +15,7 @@ const CategoryPage = () => {
   // Fetch all categories
   const fetchCategories = async () => {
     try {
-      const { data } = await axios.get("http://localhost:3000/api/category/get", {
+      const { data } = await axios.get("https://expense-tracker-be-iguz.onrender.com/api/category/get", {
         withCredentials: true,
       });
       setCategories(data);
@@ -34,7 +34,7 @@ const CategoryPage = () => {
 
     try {
       await axios.post(
-        "http://localhost:3000/api/category/create",
+        "https://expense-tracker-be-iguz.onrender.com/api/category/create",
         { name, color },
         { withCredentials: true }
       );
@@ -61,7 +61,7 @@ const CategoryPage = () => {
     e.preventDefault();
     try {
       const { data } = await axios.put(
-        `http://localhost:3000/api/category/update/${editId}`,
+        `https://expense-tracker-be-iguz.onrender.com/api/category/update/${editId}`,
         { name: editName, color: editColor },
         { withCredentials: true }
       );
@@ -81,7 +81,7 @@ const CategoryPage = () => {
 
     try {
       await axios.delete(
-        `http://localhost:3000/api/category/delete/${id}`,
+        `https://expense-tracker-be-iguz.onrender.com/api/category/delete/${id}`,
         { withCredentials: true }
       );
 
